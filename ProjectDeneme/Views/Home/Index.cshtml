@@ -1,0 +1,13 @@
+﻿<!--External CSS-->
+@model List<string> //karşılıyor 
+
+<h1>Anasayfa</h1>
+
+<ul>
+    
+    @foreach(var item in Model)
+    {
+        <li>@item</li>
+    }
+</ul>
+
